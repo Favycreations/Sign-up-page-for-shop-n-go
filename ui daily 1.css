@@ -1,0 +1,16 @@
+img { align-items: end;}
+main {display:flex; background-color: #E5EFFA;}
+form {width: 400px; height: 882px; margin-left: 200px; margin-right: 200px; row-gap: 15px; margin-top: 73px; margin-bottom: 58px;}
+h3{ font-family: "Inter", sans-serif; font-size: 16px; font-weight: 400;}
+h1{font-family: "Inter", sans-serif; font-size: 38px; font-weight:500;text-align: center;}
+span{ font-family: "Alegreya SC", serif; font-weight: 700;}
+input:not([type="radio"]) { width: 400px; height: 41px; padding-left: 15px; border-radius: 10px;}
+button { color: white; font-size: 16px;
+     background-color: #3E7E9D;
+      padding: 10px 20px;  
+      font-family: "Inter", sans-serif; 
+      border-radius: 10px; 
+      align-self:center; 
+      margin-top: 33px;
+    margin-left: 153px;}
+.logo {width: 83px; height: 67px; margin-left: 89px; margin-top: 37px; overlay: auto;}
